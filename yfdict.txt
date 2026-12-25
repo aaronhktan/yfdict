@@ -11568,6 +11568,7 @@
 欣羨 欣羡 [xin1 xian4] {jan1 sin6} /admirer/
 欺上瞞下 欺上瞒下 [qi1 shang4 man2 xia4] {hei1 soeng6 mun4 haa6} /(expr.) duper ses supérieurs et cacher la verité de ses subordonnés/
 欺君罔上 欺君罔上 [qi1 jun1 wang3 shang4] {hei1 gwan1 mong5 soeng6} /(expr.) duper le souverain/
+????m 欺山莫欺水 欺山莫欺水 [qi1 shan1 mo4 qi1 shui3] {hei1 saan1 mok6 hei1 seoi2} /(expr. idiom.) mieux vaut un mal connu qu'un bonheur incertain; mieux vaut un danger connu qu’un danger inconnu/(expr. idiom.) il est dangereux de jouer dans l'eau/(lit.) dénigrez la montagne mais jamais l'eau/
 欽差大臣 钦差大臣 [qin1 chai1 da4 chen2] {jam1 caai1 daai6 san4} /envoyé impérial; émissaire impériale/
 欽此 钦此 [qin1 ci3] {jam1 ci2} /mots ou phrase prononcés à la fin d'un ordre impériale/
 款 款 [kuan3] {fun2} /style; modèle/
@@ -25022,6 +25023,7 @@ in差廚 in差厨 [in5 cha1 cyu2] {in6 caa1 cyu4} /(fam.) responsable; être à 
 片過 片过 [pian4 guo4] {pin2 gwo3} /se battre/
 片開 片开 [pian4 kai1] {pin3 hoi1} /casse-toi! va te faire voir!/
 ????m 片餐飽 片餐饱 [pian4 can1 bao3] {pin2 caan1 baau2} /s'empiffrer/
+片石仔 片石仔 [pian4 shi2 zai3] {pin3 sek6 zai2} /ricochet, jeu qui consiste à faire rebondir un caillou à la surface de l'eau/
 ????m 牙屎斬斬 牙屎斩斩 [ya2 shi3 zhan3 zhan3] {ngaa4 si2 zaam2 zaam2} /(expr. idiom.) se vanter/
 牙擦蘇 牙擦苏 [ya2 ca1 su1] {ngaa4 caat3 sou1} /(fam.) vantard; fanfaron; personne qui a l'habitude de se vanter/
 牛𡁻牡丹 牛𡁻牡丹 [niu2 𡁻5 mu3 dan5] {ngau4 ziu6 maau5 daan1} /(expr. en suspens) comme donner de la confiture aux cochons; être une personne qui manque de discernement, souvent en parlant de la nourriture; ne pas avoir un palais délicat/(lit.) comme une vache mastiquant une pivoine (deuxième partie 唔知花定草|唔知花定草 « ne sachant pas faire la différence entre une fleur ou de l'herbe »)/
@@ -26372,3 +26374,4 @@ wet wet [wet1] {wet1} /s'amuser; se détendre; sortir en ville/
 浭 浭 [geng1] {gaang3} /traverser à gué/
 挭 挭 [geng3] {gaang3} /mélanger; agiter; brasser/traverser à gué (voir aussi 浭|浭)/
 握手樓 握手楼 [wo4 shou3 lou2] {aak1 sau2 lau2} /immeubles résidentiels construits avec très peu d'espace entre eux/(orig.) un appartement dans un autre immeuble serait tellement proche que l'on pourrait serrer la main de son voisin/
+吠 吠 [fei4] {fai6} /(fam.) dire des bêtises/
